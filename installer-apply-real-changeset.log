@@ -1,0 +1,96 @@
+=== AICF V5.2 — instalador canonico transaccional ===
+Raiz del repositorio (canonica): /home/z/aicf-exec/test-apply/repo
+Paquete extraido:                /home/z/aicf-exec/release/changeset-pkg
+Timestamp de backup:             20261203-024804
+
+[Fase 0]   Validacion lexica, resolucion realpath y proteccion de rutas...
+[Fase 0]   OK: 43 fila(s) validas; 0 rutas invalidas; 0 destinos protegidos; contencion realpath activa (raiz: /home/z/aicf-exec/test-apply/repo).
+
+[Fase A]   Integridad del paquete verificada (SHA-256 de cada payload contra SHA256SUMS.txt; sin archivos sin declarar).
+
+
+[Fase B]   Prevalidacion OK: 43 por aplicar, 0 ya aplicados, 0 conflictos, permisos verificados.
+
+[BACKUP]    src/app/api/generate-course/route.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/app/api/providers/routing/apply/__tests__/P3B1-RoutingApplyGuard.child.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/app/api/providers/routing/apply/__tests__/R28-WriteGuard.child.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/app/api/providers/routing/apply/route.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/components/course-studio/master-productization.tsx.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/ai/__tests__/F4-FreeOnlyApproval.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/ai/__tests__/F41-GroqIntegration.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/ai/__tests__/P3B1-SafeDockerExec.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/ai/__tests__/WP1-FreeOnlyRoutingGuard.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/__tests__/RuntimeEndpoints.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/CourseArtifactRegistry.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/EvaluateStructuralContract.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/5ER4-TransportQuotas.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/D1-Grounding.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/F46.3-LessonModel.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/G-Grounding.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/I1-Completeness.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/__tests__/S1-Acquisition.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/blueprint/__tests__/CourseBlueprintEngine.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/delivery/HTML5LearnerPackageBuilder.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/generate/route.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/interactions/__tests__/InteractionTaxonomy.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/release/ReleaseAllowlist.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/course/release/__tests__/ReleaseAllowlist.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[BACKUP]    src/lib/runtime/locale/__tests__/CountryCatalogExtended.test.ts.bak-20261203-024804 (SHA-256 del backup == BASE verificado)
+[Fase C]   Backups creados y verificados contra BASE (SHA-256) en 25 archivo(s).
+
+[OK]        installer/TEST-INSTALLER.sh — NUEVO creado
+[OK]        installer/apply-changes.sh — NUEVO creado
+[OK]        src/app/api/bff/delivery/[courseId]/short-answer/judge/route.ts — NUEVO creado
+[OK]        src/app/api/course/[id]/delivery/short-answer/judge/__tests__/ShortAnswerStudentJourney.child.ts — NUEVO creado
+[OK]        src/app/api/course/[id]/delivery/short-answer/judge/__tests__/ShortAnswerStudentJourney.test.ts — NUEVO creado
+[OK]        src/app/api/course/[id]/delivery/short-answer/judge/route.ts — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/E2E-OfflineDeterministic.test.ts — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/E2E-OfflineDeterministic.child.ts — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-brief.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-echo-bank.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-lessons.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-llm-brain.ts — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-llm-responses.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-quiz-bank.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-quotable.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-research.json — NUEVO creado
+[OK]        src/app/api/generate-course/__tests__/e2e/e2e-sa-bank.json — NUEVO creado
+[OK]        src/app/api/generate-course/route.ts — MODIFICADO (backup: src/app/api/generate-course/route.ts.bak-20261203-024804)
+[OK]        src/app/api/providers/routing/apply/__tests__/P3B1-RoutingApplyGuard.child.ts — MODIFICADO (backup: src/app/api/providers/routing/apply/__tests__/P3B1-RoutingApplyGuard.child.ts.bak-20261203-024804)
+[OK]        src/app/api/providers/routing/apply/__tests__/R28-WriteGuard.child.ts — MODIFICADO (backup: src/app/api/providers/routing/apply/__tests__/R28-WriteGuard.child.ts.bak-20261203-024804)
+[OK]        src/app/api/providers/routing/apply/__tests__/RoutingApplyAuth.test.ts — NUEVO creado
+[OK]        src/app/api/providers/routing/apply/route.ts — MODIFICADO (backup: src/app/api/providers/routing/apply/route.ts.bak-20261203-024804)
+[OK]        src/components/course-studio/master-productization.tsx — MODIFICADO (backup: src/components/course-studio/master-productization.tsx.bak-20261203-024804)
+[OK]        src/lib/ai/__tests__/F4-FreeOnlyApproval.test.ts — MODIFICADO (backup: src/lib/ai/__tests__/F4-FreeOnlyApproval.test.ts.bak-20261203-024804)
+[OK]        src/lib/ai/__tests__/F41-GroqIntegration.test.ts — MODIFICADO (backup: src/lib/ai/__tests__/F41-GroqIntegration.test.ts.bak-20261203-024804)
+[OK]        src/lib/ai/__tests__/P3B1-SafeDockerExec.test.ts — MODIFICADO (backup: src/lib/ai/__tests__/P3B1-SafeDockerExec.test.ts.bak-20261203-024804)
+[OK]        src/lib/ai/__tests__/WP1-FreeOnlyRoutingGuard.test.ts — MODIFICADO (backup: src/lib/ai/__tests__/WP1-FreeOnlyRoutingGuard.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/__tests__/RuntimeEndpoints.test.ts — MODIFICADO (backup: src/lib/runtime/__tests__/RuntimeEndpoints.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/CourseArtifactRegistry.ts — MODIFICADO (backup: src/lib/runtime/course/CourseArtifactRegistry.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/EvaluateStructuralContract.ts — MODIFICADO (backup: src/lib/runtime/course/EvaluateStructuralContract.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/5ER4-TransportQuotas.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/5ER4-TransportQuotas.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/D1-Grounding.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/D1-Grounding.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/F46.3-LessonModel.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/F46.3-LessonModel.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/G-Grounding.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/G-Grounding.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/I1-Completeness.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/I1-Completeness.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/__tests__/S1-Acquisition.test.ts — MODIFICADO (backup: src/lib/runtime/course/__tests__/S1-Acquisition.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/blueprint/__tests__/CourseBlueprintEngine.test.ts — MODIFICADO (backup: src/lib/runtime/course/blueprint/__tests__/CourseBlueprintEngine.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/delivery/HTML5LearnerPackageBuilder.ts — MODIFICADO (backup: src/lib/runtime/course/delivery/HTML5LearnerPackageBuilder.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/generate/route.ts — MODIFICADO (backup: src/lib/runtime/course/generate/route.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/interactions/__tests__/InteractionTaxonomy.test.ts — MODIFICADO (backup: src/lib/runtime/course/interactions/__tests__/InteractionTaxonomy.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/release/ReleaseAllowlist.ts — MODIFICADO (backup: src/lib/runtime/course/release/ReleaseAllowlist.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/course/release/__tests__/ReleaseAllowlist.test.ts — MODIFICADO (backup: src/lib/runtime/course/release/__tests__/ReleaseAllowlist.test.ts.bak-20261203-024804)
+[OK]        src/lib/runtime/locale/__tests__/CountryCatalogExtended.test.ts — MODIFICADO (backup: src/lib/runtime/locale/__tests__/CountryCatalogExtended.test.ts.bak-20261203-024804)
+
+=== Resumen ===
+Aplicados          : 25 modificados + 18 nuevos
+Ya aplicados       : 0 (hash exacto)
+Conflictos         : 0
+Backups conservados: 25 (sufijo .bak-20261203-024804)
+
+El changeset quedo verificado byte a byte (SHA-256 final OK en todos los destinos).
+
+Validaciones posteriores recomendadas (offline, US$0):
+  bun install --frozen-lockfile
+  bun test
+  bun run lint

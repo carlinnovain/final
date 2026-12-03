@@ -1,0 +1,63 @@
+{
+  "topic": "Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas",
+  "summary": "Real-source research for \"Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas\" via Tavily: 4 admissible source(s) across 1 objective-derived query.",
+  "keyFacts": [
+    "La Resolución SBS N° 383-2015 aprueba el Reglamento de Gestión de Riesgos. Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad. El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El apetito de riesgo debe ser aprobado por el directorio cada año.",
+    "La Ley N° 31143 regula los servicios financieros digitales. Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS. El registro ante la SBS es obligatorio para operar. La ley fomenta la innovación financiera con sandbox regulatorio. Las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización.",
+    "Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero. El riesgo tecnológico lidera el crecimiento de incidentes. Las entidades reportan eventos de pérdida operacional con taxonomías estándar. La medición admite matrices de calor y escenarios de pérdida. La alta dirección revisa los KRIs cada mes. La cultura de riesgo es factor crítico del sistema de gestión.",
+    "La guía de la SBS detalla las tres líneas de defensa: la primera controla el riesgo operativo, la segunda diseña la política y mide, la tercera asegura independientemente. Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes. La granularidad recomendada son 30 a 60 eventos por categoría SBS. El plan de continuidad debe probarse una vez al año."
+  ],
+  "gaps": [
+    "[assumption] jurisdiction derived from country=\"pe\"",
+    "[profile] topic=\"regulatory\" × country=\"PE\" → source profile \"regulatory-pe\""
+  ],
+  "confidence": 0.7,
+  "provider": "tavily",
+  "queriesExecuted": [
+    "Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas"
+  ],
+  "creditsUsed": 6,
+  "acquisitionStatus": "SUCCESS",
+  "sources": [
+    {
+      "title": "Resolución SBS N° 383-2015 — Reglamento de Gestión de Riesgos",
+      "url": "https://www.sbs.gob.pe/normativas/resolucion-sbs-383-2015",
+      "content": "La Resolución SBS N° 383-2015 aprueba el Reglamento de Gestión de Riesgos. Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad. El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El apetito de riesgo debe ser aprobado por el directorio cada año. La Resolución SBS N° 383-2015 aprueba el Reglamento de Gestión de Riesgos. Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad. El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El apetito de riesgo debe ser aprobado por el directorio cada año. La Resolución SBS N° 383-2015 aprueba el Reglamento de Gestión de Riesgos. Exige un sistema integral de gestión de riesgos acorde al tamaño y complejidad de la empresa. El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El apetito de riesgo debe ser aprobado por el directorio cada año. El plan de continuidad debe probarse anualmente con simulación. La Resolución SBS N° 383-2015 aprueba el Reglamento de Gestión de Riesgos y exige que las empresas del sistema financiero implementen un sistema integral de gestión de riesgos acorde con su tamaño, la naturaleza de sus operaciones y su complejidad. El reglamento requiere identificar, medir, monitorear, controlar y reportar los riesgos. La matriz de riesgos debe documentar la probabilidad e impacto de cada evento. El apetito de riesgo debe ser aprobado por el directorio y revisado al menos una vez al año. Las fintechs bajo régimen de supervisión de la SBS deben presentar reportes periódicos. El plan de continuidad del negocio debe probarse al menos una vez al año mediante ejercicios de simulación. El riesgo operacional incluye el riesgo de fraude interno y externo, el riesgo legal y el riesgo tecnológico. La SBS puede solicitar la remediación de las brechas detectadas en las inspecciones.",
+      "confidence": 0.9,
+      "provider": "tavily",
+      "retrievedAt": "2026-12-03T02:23:06.263Z",
+      "hash": "cd422242d22aa6c5dd252cf8f2684828af2cb42477b31dd792a4ef2e6bc3b69f",
+      "type": "web"
+    },
+    {
+      "title": "Ley N° 31143 — Ley Fintech del Perú",
+      "url": "https://www.sbs.gob.pe/normativas/ley-31143",
+      "content": "La Ley N° 31143 regula los servicios financieros digitales. Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS. El registro ante la SBS es obligatorio para operar. La ley fomenta la innovación financiera con sandbox regulatorio. Las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. La Ley N° 31143 regula los servicios financieros digitales. Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS. El registro ante la SBS es obligatorio para operar. La ley fomenta la innovación financiera con sandbox regulatorio. Las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. La Ley N° 31143 regula los servicios financieros digitales. Las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS. El registro ante la SBS es obligatorio para operar. La ley fomenta la innovación financiera con sandbox regulatorio. Las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. El gobierno corporativo exige roles claros entre directorio y dirección. La Ley N° 31143, Ley Fintek del Perú, regula los servicios financieros digitales y establece que las empresas que presten servicios financieros no regulados deben solicitar autorización de funcionamiento ante la SBS. La ley fomenta la innovación financiera con enfoque de sandbox regulatorio. Las empresas autorizadas deben cumplir las disposiciones de gestión de riesgos aplicables a su categoría. El registro ante la SBS es obligatorio para operar. La ley promueve la inclusión financiera y la competencia en el sistema financiero peruano. Las sanciones por incumplimiento incluyen multas e incluso la cancelación de la autorización. La SBS emite normas complementarias para cada tipo de servicio fintech. El gobierno corporativo exige roles claros entre el directorio, la alta dirección y las tres líneas de defensa.",
+      "confidence": 0.9,
+      "provider": "tavily",
+      "retrievedAt": "2026-12-03T02:23:06.264Z",
+      "hash": "86e8a76ea096fb67b18cdd20290e65ddb74684f4ba90c050d998bb004b3878af",
+      "type": "web"
+    },
+    {
+      "title": "SBS — Publicaciones y reportes de supervisión",
+      "url": "https://www.gob.pe/institucion/sbs/informes-publicaciones",
+      "content": "Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero. El riesgo tecnológico lidera el crecimiento de incidentes. Las entidades reportan eventos de pérdida operacional con taxonomías estándar. La medición admite matrices de calor y escenarios de pérdida. La alta dirección revisa los KRIs cada mes. La cultura de riesgo es factor crítico del sistema de gestión. Los reportes de la SBS consolidan indicadores de riesgo operacional del sistema financiero. El riesgo tecnológico lidera el crecimiento de incidentes. Las entidades reportan eventos de pérdida operacional con taxonomías estándar. La medición admite matrices de calor y escenarios de pérdida. La alta dirección revisa los KRIs cada mes. La cultura de riesgo es factor crítico del sistema de gestión. Los reportes de supervisión de la SBS consolidan indicadores de riesgo operacional del sistema financiero peruano. El riesgo tecnológico es la categoría con mayor crecimiento de incidentes. Las entidades supervisadas reportan eventos de pérdida operacional usando taxonomías estándar. La medición admite matrices de calor y escenarios de pérdida. La alta dirección debe revisar los KRIs cada mes. La cultura de riesgo es factor crítico y la capacitación reduce el fraude interno. Los reportes de supervisión de la SBS consolidan indicadores de riesgo operacional del sistema financiero peruano, incluyendo eventos de fraude, ciberataques y fallas operativas. El reporte anual destaca que el riesgo tecnológico es la categoría con mayor crecimiento de incidentes. Las entidades supervisadas reportan eventos de pérdida operacional usando taxonomías estándar de la SBS. La medición del riesgo operacional puede realizarse con enfoques cualitativos como matrices de calor, y enfoques cuantitativos como escenarios de pérdida. La SBS recomienda que la alta dirección revise los indicadores clave de riesgo (KRIs) con frecuencia mensual. La cultura de riesgo es un factor crítico para la eficacia del sistema de gestión. La capacitación continua del personal reduce los eventos de fraude interno.",
+      "confidence": 0.9,
+      "provider": "tavily",
+      "retrievedAt": "2026-12-03T02:23:06.264Z",
+      "hash": "1f75c922070c5c508613c2acfdb66b37f8065befef6c7d1b6950d7790cab40c1",
+      "type": "web"
+    },
+    {
+      "title": "SBS — Guía de implementación del sistema de gestión de riesgos",
+      "url": "https://www.sbs.gob.pe/documentos/guia-sistema-gestion-riesgos",
+      "content": "La guía de la SBS detalla las tres líneas de defensa: la primera controla el riesgo operativo, la segunda diseña la política y mide, la tercera asegura independientemente. Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes. La granularidad recomendada son 30 a 60 eventos por categoría SBS. El plan de continuidad debe probarse una vez al año. La guía de la SBS detalla las tres líneas de defensa: la primera controla el riesgo operativo, la segunda diseña la política y mide, la tercera asegura independientemente. Cada proceso exige artefactos auditables: inventario, matriz, KRIs, planes y reportes. La granularidad recomendada son 30 a 60 eventos atómicos por categoría SBS. El plan de continuidad debe probarse una vez al año con simulación. La guía de la SBS detalla las tres líneas de defensa: la primera línea controla el riesgo en la operación diaria, la segunda línea diseña la política, mide y desafía, y la tercera línea asegura de forma independiente. Cada proceso exige artefactos auditables: inventario, matriz de riesgos, KRIs, planes de remediación y reportes. La granularidad recomendada son 30 a 60 eventos atómicos por categoría de la taxonomía SBS. La guía de la SBS detalla el sistema integral de gestión de riesgos: identificar los eventos, medir con escalas documentadas, monitorear con indicadores, controlar con planes y reportar con evidencia. El modelo de tres líneas de defensa distribuye la responsabilidad: la primera línea, dueña del negocio, asume y controla el riesgo en la operación diaria; la segunda línea diseña la política, mide y desafía; la tercera línea, auditoría interna, asegura de forma independiente. El directorio aprueba el apetito de riesgo y supervisa el sistema completo. Para una fintech en régimen de supervisión, cada proceso se materializa en artefactos auditables: inventario de riesgos, matriz de probabilidad e impacto, KRIs mensuales, planes de remediación y reportes periódicos. La granularidad recomendada converge en 30 a 60 eventos atómicos mapeados a las categorías de la taxonomía SBS: fraude interno, fraude externo, riesgo legal y riesgo tecnológico. Un inventario grueso de 10 a 15 categorías esconde eventos; un inventario fino de 80 a 120 encarece el monitoreo.",
+      "confidence": 0.9,
+      "provider": "tavily",
+      "retrievedAt": "2026-12-03T02:23:06.264Z",
+      "hash": "1be4e063f558431f26edc8fed69ae8c141f5bccaf18a02940ddbe7aaa3e22f08",
+      "type": "web"
+    }
+  ]
+}

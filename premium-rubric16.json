@@ -1,0 +1,10 @@
+{
+  "evaluatedAt": "2026-12-03T02:25:30.894Z",
+  "releaseRevision": "r1",
+  "totalScore": 88.35,
+  "tier": "QUALITY_REVIEW",
+  "decision": "NEEDS_IMPROVEMENT",
+  "hardGateBlockers": [],
+  "obligatoryNotTested": [],
+  "evaluationFailed": false
+}

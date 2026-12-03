@@ -1,0 +1,102 @@
+{
+  "label": "E2E_OFFLINE_DETERMINISTIC",
+  "generatedAt": "2026-12-03T02:25:31.041Z",
+  "brief": {
+    "title": "Gestión de Riesgos y Cumplimiento Normativo para Fintechs Peruanas",
+    "level": "Intermedio",
+    "audience": "profesionales de cumplimiento y gestión de riesgos en fintechs peruanas",
+    "locale": "es",
+    "country": "pe",
+    "commercialObjective": "Implementar un programa de gestión de riesgos operativos que cumpla la Resolución SBS N° 383-2015 para una fintech peruana en régimen de supervisión, incluyendo la matriz de riesgos, el apetito aprobado por el directorio y el plan de continuidad del negocio.",
+    "premiumLevel": "Premium",
+    "mode": "Premium",
+    "objective": "Capacitar al equipo de cumplimiento y riesgo de una fintech peruana para diseñar, documentar y sostener un sistema de gestión de riesgos alineado con la regulación de la SBS y las mejores prácticas del sector.",
+    "moduleSelectionMode": "MANUAL",
+    "manualModuleCount": 3,
+    "pricing": {
+      "amount": 149,
+      "currency": "PEN",
+      "country": "PE"
+    }
+  },
+  "courseId": "course-mx6xk16c-spup",
+  "jobId": "job-mx6xk16c-spup",
+  "zip": {
+    "path": "versions/r1/course-mx6xk16c-spup-r1.zip",
+    "sha256": "03181f45989889b390c9ed0d6dccad0e9cdeeaf0d1f792d28b851bb523aa4ea9",
+    "bytes": 376650
+  },
+  "simulatedBoundaries": [
+    "Proveedor LLM (LiteLLMAdapter REAL contra http://litellm-loopback.e2e.internal): respondedor determinista por reglas (curriculum/lecciones/quiz/SO corto/juez) + verificador léxico con stemming. Cero llamadas de red reales.",
+    "Research (TavilyResearchProvider REAL contra /search y /extract servidos por el stub de fetch): fixture determinista de 16 fuentes (e2e-research.json). Cero llamadas de red reales.",
+    "Diagramas (Kroki REAL contra http://kroki-loopback.e2e.internal): SVG determinista por hash de URL.",
+    "Imágenes (ImageGenerator REAL): proveedores anónimos bloqueados con 404 inmediato → fallback SVG local determinista del propio generador."
+  ],
+  "boundaryStats": {
+    "llmCalls": 48,
+    "llmMatched": 48,
+    "llmUnmatched": 0,
+    "tavilySearch": 1,
+    "tavilyExtract": 1,
+    "krokiCalls": 3,
+    "imageBlocked": 16,
+    "blockedExternal": 0,
+    "blockedUrls": []
+  },
+  "quality": {
+    "status": "completed",
+    "qualityScore": 80,
+    "premiumScore": 96,
+    "premiumDecision": "PREMIUM_READY",
+    "commercialReadinessScore": 84
+  },
+  "extraction": {
+    "ok": true,
+    "localeCheck": {
+      "ok": true,
+      "country": "Peru",
+      "countryCode": "pe",
+      "locale": "es",
+      "currency": {
+        "code": "PEN",
+        "symbol": "S/",
+        "formatLocale": "es-PE"
+      }
+    },
+    "fileCount": 91,
+    "hasIndex": true,
+    "hasManifest": true,
+    "hasLessons": true,
+    "hasAssets": true,
+    "hasQuiz": true,
+    "absoluteRefs": 0,
+    "missingAssets": [],
+    "zipBytes": 376650,
+    "zipSha256Extracted": "03181f45989889b390c9ed0d6dccad0e9cdeeaf0d1f792d28b851bb523aa4ea9",
+    "zipSha256MatchesRelease": true,
+    "indexBytes": 272473,
+    "sampleFiles": [
+      "course-mx6xk16c-spup/lesson-3.md",
+      "course-mx6xk16c-spup/image-concept-9.svg",
+      "course-mx6xk16c-spup/lesson-11.md",
+      "course-mx6xk16c-spup/image-concept-4.svg",
+      "course-mx6xk16c-spup/image-concept-6.svg",
+      "course-mx6xk16c-spup/lesson-12.md",
+      "course-mx6xk16c-spup/asset-infographic.svg",
+      "course-mx6xk16c-spup/course.md",
+      "course-mx6xk16c-spup/asset-svg.svg",
+      "course-mx6xk16c-spup/lesson-9.md",
+      "course-mx6xk16c-spup/image-concept-2.svg",
+      "course-mx6xk16c-spup/lesson-1.md"
+    ]
+  },
+  "viewer": {
+    "ok": true,
+    "httpStatus": 200,
+    "contentType": "text/html; charset=utf-8",
+    "csp": "default-src 'none'; style-src 'unsafe-inline'; script-src 'unsafe-inline'; img-src data:; connect-src 'none'; form-action 'none'; frame-ancestors 'self'",
+    "previewSha256": "6f0342ce2470ad416100821515eaa85378a2dc6c330b1320f87c62f73befe624",
+    "zipIndexSha256": "6f0342ce2470ad416100821515eaa85378a2dc6c330b1320f87c62f73befe624",
+    "bytesMatch": true
+  }
+}

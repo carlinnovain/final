@@ -1,0 +1,121 @@
+===================================================================
+TEST-INSTALLER — instalador canonico AICF V5.2 (sandbox: /tmp/aicf-installer-tests.10776.786612224)
+===================================================================
+
+--- P1: happy path (2 MODIFIED + 1 NEW en subdirectorio nuevo) ---
+  [PASS] P1 aplica limpio (exit 0)
+  [PASS] P1 a.ts == FINAL
+  [PASS] P1 c.ts (nuevo) == FINAL
+  [PASS] P1 conserva 2 backups
+  [PASS] P1 sin temporales residuales
+  [PASS] P1 mensaje final veraz (SHA-256 final OK)
+
+--- P2: segunda ejecución idempotente ---
+  [PASS] P2 re-ejecución termina exit 0 (exit 0)
+  [PASS] P2 reporta YA APLICADO por hash
+  [PASS] P2 no crea backups nuevos
+
+--- P3: variante normalizada './src/lib/a2.ts' se acepta (dentro de la raíz) ---
+  [PASS] P3 './'-prefijo normaliza dentro de la raíz (exit 0)
+  [PASS] P3 aplicado en ruta normalizada
+
+--- N1: traversal '../escape-n1.txt' ---
+  [PASS] N1 rechazado (exit 2) (exit 2)
+  [PASS] N1 nada fuera de la raíz
+
+--- N2: traversal codificado 'foo/../../escape-n2.txt' ---
+  [PASS] N2 rechazado (exit 2) (exit 2)
+  [PASS] N2 nada fuera del sandbox
+
+--- N2b: 'sub/./../escape-n2b.txt' (normalización con ..) ---
+  [PASS] N2b rechazado (exit 2) (exit 2)
+
+--- N3: ruta absoluta '/tmp/...' ---
+  [PASS] N3 rechazado (exit 2) (exit 2)
+  [PASS] N3 no creó el archivo absoluto
+
+--- N3b: separador Windows 'src\\evil.txt' ---
+  [PASS] N3b rechazado (exit 2) (exit 2)
+
+--- N4: symlink que apunta fuera de la raíz ---
+  [PASS] N4 rechazado (exit 2) (exit 2)
+  [PASS] N4 nada escrito a través del symlink
+
+--- N5: symlink en directorio padre (apunta DENTRO de la raíz) ---
+  [PASS] N5 rechazado (exit 2, componente symlink) (exit 2)
+  [PASS] N5 nada escrito vía symlink de padre
+
+--- N6a: protegido por ruta resuelta './litellm-config.yaml' ---
+  [PASS] N6a rechazado (exit 2, protegido resuelto) (exit 2)
+  [PASS] N6a litellm-config.yaml intacto
+
+--- N6b: FROZEN 'src/lib/runtime/course/CourseWorker.ts' ---
+  [PASS] N6b rechazado (exit 2, FROZEN) (exit 2)
+  [PASS] N6b CourseWorker.ts intacto
+
+--- N6c: protegido real 'src/lib/ai/free-only-approval.json' (gap del REPAIR) ---
+  [PASS] N6c rechazado (exit 2, ruta real del protegido) (exit 2)
+  [PASS] N6c free-only-approval.json intacto
+
+--- N7: backup corrupto tras copiar (hook backup-corrupt) ---
+  [PASS] N7 aborta (exit 2) (exit 2)
+  [PASS] N7 destino NO modificado
+  [PASS] N7 backups parciales limpiados
+  [PASS] N7 mensaje veraz (NO coincide con BASE)
+
+--- N8a: hash BASE incorrecto (destino divergente) ---
+  [PASS] N8a conflicto (exit 1) (exit 1)
+  [PASS] N8a destino intacto
+
+--- N8b: hash BASE ausente (fila malformada) ---
+  [PASS] N8b rechazado (exit 2, fila malformada) (exit 2)
+
+--- N8c: MODIFIED con BASE=ABSENT (contradictorio) ---
+  [PASS] N8c rechazado (exit 2, MODIFIED sin BASE) (exit 2)
+
+--- N8d: NEW con BASE no-ABSENT (contradictorio) ---
+  [PASS] N8d rechazado (exit 2, NEW con BASE) (exit 2)
+
+--- N9a: colisión — NEW preexistente con contenido distinto ---
+  [PASS] N9a conflicto (exit 1) (exit 1)
+  [PASS] N9a preexistente intacto
+
+--- N9b: colisión — destino es un DIRECTORIO ---
+  [PASS] N9b conflicto (exit 1) (exit 1)
+
+--- N10: archivo de origen ausente en el paquete ---
+  [PASS] N10 rechazado (exit 2, FALTA payload) (exit 2)
+
+--- N10b: anti-contrabando — payload sin declarar en CHANGESET ---
+  [PASS] N10b rechazado (exit 2, archivo no declarado) (exit 2)
+
+--- N11: fallo a mitad de aplicación → rollback completo VERIFICADO ---
+  [PASS] N11 aborta con rollback (exit 1) (exit 1)
+  [PASS] N11 rollback declarado VERIFICADO
+  [PASS] N11 f1 restaurado == BASE
+  [PASS] N11 f2 restaurado == BASE
+  [PASS] N11 f3 restaurado == BASE
+  [PASS] N11 NUEVO no creado (o eliminado)
+  [PASS] N11 sin temporales
+
+--- N12: rollback que NO puede verificarse (hook rollback-sabotage) ---
+  [PASS] N12 aborta (exit 1) (exit 1)
+  [PASS] N12 declara ROLLBACK INCOMPLETO (veraz)
+  [PASS] N12 NO declara rollback completo
+
+--- N13: payload corrupto (hash de SHA256SUMS no coincide) ---
+  [PASS] N13 rechazado (exit 2, hash divergente) (exit 2)
+
+--- N14: FINAL de CHANGESET != SHA256SUMS ---
+  [PASS] N14 rechazado (exit 2, FINAL != SHA256SUMS) (exit 2)
+
+--- N15: intento de crear spend-authorization.json ---
+  [PASS] N15 rechazado (exit 2, prohibido por Constitución B) (exit 2)
+  [PASS] N15 no se creó
+
+--- N16: ruta con '/' final ---
+  [PASS] N16 rechazado (exit 2, '/' final) (exit 2)
+
+===================================================================
+RESULTADO: 58 pass / 0 fail
+===================================================================

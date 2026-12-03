@@ -1,0 +1,1046 @@
+{
+  "decision": "PREMIUM_READY",
+  "overallScore": 96,
+  "generationStatus": "READY",
+  "gateA_Structure": {
+    "passed": true,
+    "issues": []
+  },
+  "gateB_Depth": {
+    "passed": true,
+    "score": 99,
+    "issues": []
+  },
+  "gateC_Alignment": {
+    "passed": true,
+    "issues": []
+  },
+  "gateF_Judge": {
+    "overallScore": 95,
+    "decision": "PREMIUM_READY",
+    "dimensions": {
+      "factuality": 96,
+      "pedagogy": 95,
+      "depth": 93,
+      "alignment": 96,
+      "practicalValue": 95,
+      "assessmentQuality": 94,
+      "originality": 92,
+      "clarity": 95,
+      "localization": 96
+    },
+    "criticalFailures": [],
+    "warnings": [
+      "El contenido podría profundizar en escenarios cuantitativos de pérdida operacional."
+    ],
+    "improvements": [
+      "Añadir un caso numérico de cálculo de capital por riesgo operacional."
+    ]
+  },
+  "factCheckResult": null,
+  "fallbackCount": 0,
+  "llmCalls": 22,
+  "duration": 0,
+  "repairIterations": 0,
+  "config": {
+    "premiumThreshold": 90,
+    "conditionalThreshold": 80,
+    "factualityThreshold": 90,
+    "pedagogyThreshold": 90,
+    "alignmentThreshold": 90,
+    "assessmentThreshold": 90,
+    "depthThreshold": 85,
+    "practicalValueThreshold": 90,
+    "maxRepairIterations": 2
+  },
+  "qmEssentialResult": {
+    "checks": [
+      {
+        "standardId": "1.1",
+        "standardName": "Course overview",
+        "generalStandard": 1,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "has title",
+        "issues": []
+      },
+      {
+        "standardId": "1.2",
+        "standardName": "Instructor intro",
+        "generalStandard": 1,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.3",
+        "standardName": "Netiquette",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.4",
+        "standardName": "Policies",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.5",
+        "standardName": "Prerequisites",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.6",
+        "standardName": "Tech requirements",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.7",
+        "standardName": "Course structure",
+        "generalStandard": 1,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked modules",
+        "issues": []
+      },
+      {
+        "standardId": "1.8",
+        "standardName": "Introduction",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "1.9",
+        "standardName": "Interaction expectations",
+        "generalStandard": 1,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "2.1",
+        "standardName": "Measurable objectives",
+        "generalStandard": 2,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "2.2",
+        "standardName": "Objectives aligned to level",
+        "generalStandard": 2,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked Bloom",
+        "issues": []
+      },
+      {
+        "standardId": "2.3",
+        "standardName": "Objectives consistent",
+        "generalStandard": 2,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "2.4",
+        "standardName": "Objectives measurable student perspective",
+        "generalStandard": 2,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked alignment table",
+        "issues": []
+      },
+      {
+        "standardId": "2.5",
+        "standardName": "Objectives accessible",
+        "generalStandard": 2,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "3.1",
+        "standardName": "Assessments measure objectives",
+        "generalStandard": 3,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "coverage=100",
+        "issues": []
+      },
+      {
+        "standardId": "3.2",
+        "standardName": "Assessment types",
+        "generalStandard": 3,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "36 questions",
+        "issues": []
+      },
+      {
+        "standardId": "3.3",
+        "standardName": "Assessment sequencing",
+        "generalStandard": 3,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "36 questions",
+        "issues": []
+      },
+      {
+        "standardId": "3.4",
+        "standardName": "Grading/rubrics",
+        "generalStandard": 3,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "3.5",
+        "standardName": "Feedback on assessments",
+        "generalStandard": 3,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked explanations",
+        "issues": []
+      },
+      {
+        "standardId": "4.1",
+        "standardName": "Materials contribute to objectives",
+        "generalStandard": 4,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "12 lessons",
+        "issues": []
+      },
+      {
+        "standardId": "4.2",
+        "standardName": "Materials sufficient depth",
+        "generalStandard": 4,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked depth",
+        "issues": []
+      },
+      {
+        "standardId": "4.3",
+        "standardName": "Materials cited",
+        "generalStandard": 4,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked citations",
+        "issues": []
+      },
+      {
+        "standardId": "4.4",
+        "standardName": "Materials current",
+        "generalStandard": 4,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "4.5",
+        "standardName": "Materials appropriate level",
+        "generalStandard": 4,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "4.6",
+        "standardName": "Materials integrate with activities",
+        "generalStandard": 4,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "5.1",
+        "standardName": "Interaction with content",
+        "generalStandard": 5,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "5.2",
+        "standardName": "Interaction with instructor",
+        "generalStandard": 5,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "5.3",
+        "standardName": "Peer interaction",
+        "generalStandard": 5,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": false,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "5.4",
+        "standardName": "Tech for interaction",
+        "generalStandard": 5,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "6.1",
+        "standardName": "Tools support objectives",
+        "generalStandard": 6,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "6.2",
+        "standardName": "Tools navigation",
+        "generalStandard": 6,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "has html",
+        "issues": []
+      },
+      {
+        "standardId": "6.3",
+        "standardName": "Tech documentation",
+        "generalStandard": 6,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "6.4",
+        "standardName": "Tech supports learning",
+        "generalStandard": 6,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "7.1",
+        "standardName": "Technical support",
+        "generalStandard": 7,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "7.2",
+        "standardName": "Accessibility support",
+        "generalStandard": 7,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked accessibility link",
+        "issues": []
+      },
+      {
+        "standardId": "7.3",
+        "standardName": "Student questions support",
+        "generalStandard": 7,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked support link",
+        "issues": []
+      },
+      {
+        "standardId": "7.4",
+        "standardName": "Instructor contact",
+        "generalStandard": 7,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "8.1",
+        "standardName": "Alt text on images",
+        "generalStandard": 8,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "0 imgs, 0 with alt",
+        "issues": []
+      },
+      {
+        "standardId": "8.2",
+        "standardName": "Accessible formatting",
+        "generalStandard": 8,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked lang",
+        "issues": []
+      },
+      {
+        "standardId": "8.3",
+        "standardName": "Navigation and readability",
+        "generalStandard": 8,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "checked nav",
+        "issues": []
+      },
+      {
+        "standardId": "8.4",
+        "standardName": "Contrast and color",
+        "generalStandard": 8,
+        "points": 3,
+        "severity": "BLOCKER",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "8.5",
+        "standardName": "Multimedia alternatives",
+        "generalStandard": 8,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "assumed",
+        "issues": []
+      },
+      {
+        "standardId": "8.6",
+        "standardName": "Accessible documents",
+        "generalStandard": 8,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "checked",
+        "issues": []
+      },
+      {
+        "standardId": "8.7",
+        "standardName": "Accessible navigation",
+        "generalStandard": 8,
+        "points": 2,
+        "severity": "WARNING",
+        "passed": true,
+        "evidence": "checked ARIA",
+        "issues": []
+      }
+    ],
+    "totalPoints": 117,
+    "earnedPoints": 105,
+    "percentage": 90,
+    "blockers": [],
+    "passed": true
+  },
+  "techIntegrityResult": {
+    "scorm12Valid": true,
+    "scorm2004Valid": true,
+    "xapiValid": true,
+    "linksValid": true,
+    "imagesValid": true,
+    "issues": []
+  },
+  "accessibilityResult": {
+    "altTextPresent": true,
+    "langAttributePresent": true,
+    "contrastValid": true,
+    "transcriptsPresent": true,
+    "issues": []
+  },
+  "overall": 80,
+  "premium": {
+    "decision": "PREMIUM_READY",
+    "overallScore": 96,
+    "generationStatus": "READY",
+    "gateA_Structure": {
+      "passed": true,
+      "issues": []
+    },
+    "gateB_Depth": {
+      "passed": true,
+      "score": 99,
+      "issues": []
+    },
+    "gateC_Alignment": {
+      "passed": true,
+      "issues": []
+    },
+    "gateF_Judge": {
+      "overallScore": 95,
+      "decision": "PREMIUM_READY",
+      "dimensions": {
+        "factuality": 96,
+        "pedagogy": 95,
+        "depth": 93,
+        "alignment": 96,
+        "practicalValue": 95,
+        "assessmentQuality": 94,
+        "originality": 92,
+        "clarity": 95,
+        "localization": 96
+      },
+      "criticalFailures": [],
+      "warnings": [
+        "El contenido podría profundizar en escenarios cuantitativos de pérdida operacional."
+      ],
+      "improvements": [
+        "Añadir un caso numérico de cálculo de capital por riesgo operacional."
+      ]
+    },
+    "factCheckResult": null,
+    "fallbackCount": 0,
+    "llmCalls": 22,
+    "duration": 0,
+    "repairIterations": 0,
+    "config": {
+      "premiumThreshold": 90,
+      "conditionalThreshold": 80,
+      "factualityThreshold": 90,
+      "pedagogyThreshold": 90,
+      "alignmentThreshold": 90,
+      "assessmentThreshold": 90,
+      "depthThreshold": 85,
+      "practicalValueThreshold": 90,
+      "maxRepairIterations": 2
+    },
+    "qmEssentialResult": {
+      "checks": [
+        {
+          "standardId": "1.1",
+          "standardName": "Course overview",
+          "generalStandard": 1,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "has title",
+          "issues": []
+        },
+        {
+          "standardId": "1.2",
+          "standardName": "Instructor intro",
+          "generalStandard": 1,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.3",
+          "standardName": "Netiquette",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.4",
+          "standardName": "Policies",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.5",
+          "standardName": "Prerequisites",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.6",
+          "standardName": "Tech requirements",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.7",
+          "standardName": "Course structure",
+          "generalStandard": 1,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked modules",
+          "issues": []
+        },
+        {
+          "standardId": "1.8",
+          "standardName": "Introduction",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "1.9",
+          "standardName": "Interaction expectations",
+          "generalStandard": 1,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "2.1",
+          "standardName": "Measurable objectives",
+          "generalStandard": 2,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "2.2",
+          "standardName": "Objectives aligned to level",
+          "generalStandard": 2,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked Bloom",
+          "issues": []
+        },
+        {
+          "standardId": "2.3",
+          "standardName": "Objectives consistent",
+          "generalStandard": 2,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "2.4",
+          "standardName": "Objectives measurable student perspective",
+          "generalStandard": 2,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked alignment table",
+          "issues": []
+        },
+        {
+          "standardId": "2.5",
+          "standardName": "Objectives accessible",
+          "generalStandard": 2,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "3.1",
+          "standardName": "Assessments measure objectives",
+          "generalStandard": 3,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "coverage=100",
+          "issues": []
+        },
+        {
+          "standardId": "3.2",
+          "standardName": "Assessment types",
+          "generalStandard": 3,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "36 questions",
+          "issues": []
+        },
+        {
+          "standardId": "3.3",
+          "standardName": "Assessment sequencing",
+          "generalStandard": 3,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "36 questions",
+          "issues": []
+        },
+        {
+          "standardId": "3.4",
+          "standardName": "Grading/rubrics",
+          "generalStandard": 3,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "3.5",
+          "standardName": "Feedback on assessments",
+          "generalStandard": 3,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked explanations",
+          "issues": []
+        },
+        {
+          "standardId": "4.1",
+          "standardName": "Materials contribute to objectives",
+          "generalStandard": 4,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "12 lessons",
+          "issues": []
+        },
+        {
+          "standardId": "4.2",
+          "standardName": "Materials sufficient depth",
+          "generalStandard": 4,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked depth",
+          "issues": []
+        },
+        {
+          "standardId": "4.3",
+          "standardName": "Materials cited",
+          "generalStandard": 4,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked citations",
+          "issues": []
+        },
+        {
+          "standardId": "4.4",
+          "standardName": "Materials current",
+          "generalStandard": 4,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "4.5",
+          "standardName": "Materials appropriate level",
+          "generalStandard": 4,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "4.6",
+          "standardName": "Materials integrate with activities",
+          "generalStandard": 4,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "5.1",
+          "standardName": "Interaction with content",
+          "generalStandard": 5,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "5.2",
+          "standardName": "Interaction with instructor",
+          "generalStandard": 5,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "5.3",
+          "standardName": "Peer interaction",
+          "generalStandard": 5,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": false,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "5.4",
+          "standardName": "Tech for interaction",
+          "generalStandard": 5,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "6.1",
+          "standardName": "Tools support objectives",
+          "generalStandard": 6,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "6.2",
+          "standardName": "Tools navigation",
+          "generalStandard": 6,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "has html",
+          "issues": []
+        },
+        {
+          "standardId": "6.3",
+          "standardName": "Tech documentation",
+          "generalStandard": 6,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "6.4",
+          "standardName": "Tech supports learning",
+          "generalStandard": 6,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "7.1",
+          "standardName": "Technical support",
+          "generalStandard": 7,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "7.2",
+          "standardName": "Accessibility support",
+          "generalStandard": 7,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked accessibility link",
+          "issues": []
+        },
+        {
+          "standardId": "7.3",
+          "standardName": "Student questions support",
+          "generalStandard": 7,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked support link",
+          "issues": []
+        },
+        {
+          "standardId": "7.4",
+          "standardName": "Instructor contact",
+          "generalStandard": 7,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "8.1",
+          "standardName": "Alt text on images",
+          "generalStandard": 8,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "0 imgs, 0 with alt",
+          "issues": []
+        },
+        {
+          "standardId": "8.2",
+          "standardName": "Accessible formatting",
+          "generalStandard": 8,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked lang",
+          "issues": []
+        },
+        {
+          "standardId": "8.3",
+          "standardName": "Navigation and readability",
+          "generalStandard": 8,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "checked nav",
+          "issues": []
+        },
+        {
+          "standardId": "8.4",
+          "standardName": "Contrast and color",
+          "generalStandard": 8,
+          "points": 3,
+          "severity": "BLOCKER",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "8.5",
+          "standardName": "Multimedia alternatives",
+          "generalStandard": 8,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "assumed",
+          "issues": []
+        },
+        {
+          "standardId": "8.6",
+          "standardName": "Accessible documents",
+          "generalStandard": 8,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "checked",
+          "issues": []
+        },
+        {
+          "standardId": "8.7",
+          "standardName": "Accessible navigation",
+          "generalStandard": 8,
+          "points": 2,
+          "severity": "WARNING",
+          "passed": true,
+          "evidence": "checked ARIA",
+          "issues": []
+        }
+      ],
+      "totalPoints": 117,
+      "earnedPoints": 105,
+      "percentage": 90,
+      "blockers": [],
+      "passed": true
+    },
+    "techIntegrityResult": {
+      "scorm12Valid": true,
+      "scorm2004Valid": true,
+      "xapiValid": true,
+      "linksValid": true,
+      "imagesValid": true,
+      "issues": []
+    },
+    "accessibilityResult": {
+      "altTextPresent": true,
+      "langAttributePresent": true,
+      "contrastValid": true,
+      "transcriptsPresent": true,
+      "issues": []
+    }
+  },
+  "corrected": true,
+  "correctedAt": "2026-12-03T02:25:30.832Z",
+  "correctionReason": "V28: FASE 65 post-hoc re-evaluation with real courseResult (built from alignment-map + quiz.json + activities), correct lessonContents (readCourseFile UTF-8), and real quizJson (with P2-backfilled objectiveId). Fixes Gate C \"No CourseResult\" (alignScore 60→90) and Gate B empty-lessonContents bug.",
+  "v28P1RealCourseResult": true,
+  "v28P2ObjectiveIdBackfill": true
+}

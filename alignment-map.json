@@ -1,0 +1,761 @@
+{
+  "generatedAt": "2026-12-03T02:25:30.816Z",
+  "totalObjectives": 36,
+  "direct": 36,
+  "indirect": 0,
+  "uncovered": 0,
+  "directPct": 100,
+  "assessmentCoveragePct": 100,
+  "entries": [
+    {
+      "objectiveId": "obj-m1l1-01",
+      "statement": "Write a response that demonstrates your understanding of: \"Enumerar las obligaciones clave que la Resolución SBS N° 383-2015 impone al sistema de gestión de riesgos de una empresa del sistema financie",
+      "bloomLevel": "REMEMBER",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-1"
+      ],
+      "activityIds": [
+        "act-lesson-m1-1-obj-m1l1-01"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-33"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l1-02",
+      "statement": "Write a response that demonstrates your understanding of: \"Explicar cómo la Ley N° 31143 delimita la autorización de funcionamiento y las obligaciones de una fintech ante la SBS.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-1"
+      ],
+      "activityIds": [
+        "act-lesson-m1-1-obj-m1l1-02"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-24"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l1-03",
+      "statement": "Analyze the following scenario using the concept: \"Distinguir las tres líneas de defensa y sus responsabilidades en el gobierno del riesgo de una fintech supervisada.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-1"
+      ],
+      "activityIds": [
+        "act-lesson-m1-1-obj-m1l1-03"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-10"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l2-04",
+      "statement": "Write a response that demonstrates your understanding of: \"Describir los cinco procesos del sistema de gestión de riesgos: identificar, medir, monitorear, controlar y reportar.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-2"
+      ],
+      "activityIds": [
+        "act-lesson-m1-2-obj-m1l2-04"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-25"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l2-05",
+      "statement": "Solve the following task by applying: \"Aplicar la definición de riesgo operacional de la SBS a un caso de fraude externo en una billetera digital.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-2"
+      ],
+      "activityIds": [
+        "act-lesson-m1-2-obj-m1l2-05"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-16",
+        "sa-obj-m1l2-05"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m1l2-06",
+      "statement": "Evaluate or design a solution using: \"Justificar por qué el riesgo tecnológico es la categoría con mayor crecimiento de incidentes según los reportes de supervisión de la SBS.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-2"
+      ],
+      "activityIds": [
+        "act-lesson-m1-2-obj-m1l2-06"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-3",
+        "sa-obj-m1l2-06"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m1l3-07",
+      "statement": "Write a response that demonstrates your understanding of: \"Reconocer las categorías de riesgo operacional de la taxonomía SBS: fraude interno, fraude externo, riesgo legal y riesgo tecnológico.\".",
+      "bloomLevel": "REMEMBER",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-3"
+      ],
+      "activityIds": [
+        "act-lesson-m1-3-obj-m1l3-07"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-34"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l3-08",
+      "statement": "Write a response that demonstrates your understanding of: \"Interpretar el alcance del sandbox regulatorio y su relación con la innovación financiera promovida por la Ley N° 31143.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-3"
+      ],
+      "activityIds": [
+        "act-lesson-m1-3-obj-m1l3-08"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-26"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l3-09",
+      "statement": "Analyze the following scenario using the concept: \"Comparar los enfoques cualitativos (matrices de calor) y cuantitativos (escenarios de pérdida) para medir el riesgo operacional.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-3"
+      ],
+      "activityIds": [
+        "act-lesson-m1-3-obj-m1l3-09"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-11",
+        "sa-obj-m1l3-09"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m1l4-10",
+      "statement": "Write a response that demonstrates your understanding of: \"Explicar las consecuencias del incumplimiento normativo: multas, remediación obligatoria y cancelación de la autorización SBS.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-4"
+      ],
+      "activityIds": [
+        "act-lesson-m1-4-obj-m1l4-10"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-27"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l4-11",
+      "statement": "Solve the following task by applying: \"Registrar un evento de pérdida operacional usando la taxonomía estándar de la SBS en un escenario simulado de ciberataque.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-4"
+      ],
+      "activityIds": [
+        "act-lesson-m1-4-obj-m1l4-11"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-17"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m1l4-12",
+      "statement": "Evaluate or design a solution using: \"Evaluar la cultura de riesgo de una organización a partir de indicadores observables de-reporte de incidentes.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m1-4"
+      ],
+      "activityIds": [
+        "act-lesson-m1-4-obj-m1l4-12"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-5",
+        "sa-obj-m1l4-12"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m2l1-13",
+      "statement": "Solve the following task by applying: \"Construir una matriz de riesgos documentando probabilidad e impacto para los eventos de una fintech de pagos.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-1"
+      ],
+      "activityIds": [
+        "act-lesson-m2-1-obj-m2l1-13"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-18",
+        "sa-obj-m2l1-13"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m2l1-14",
+      "statement": "Write a response that demonstrates your understanding of: \"Explicar por qué la matriz de riesgos debe documentar la probabilidad e impacto de cada evento según la SBS.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-1"
+      ],
+      "activityIds": [
+        "act-lesson-m2-1-obj-m2l1-14"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-28"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l1-15",
+      "statement": "Analyze the following scenario using the concept: \"Analizar los KRIs de riesgo operacional y su frecuencia de revisión mensual por la alta dirección.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-1"
+      ],
+      "activityIds": [
+        "act-lesson-m2-1-obj-m2l1-15"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-12"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l2-16",
+      "statement": "Write a response that demonstrates your understanding of: \"Describir el contenido mínimo del apetito de riesgo que el directorio debe aprobar y revisar al menos una vez al año.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-2"
+      ],
+      "activityIds": [
+        "act-lesson-m2-2-obj-m2l2-16"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-29"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l2-17",
+      "statement": "Solve the following task by applying: \"Diseñar indicadores clave de riesgo (KRIs) para el riesgo de fraude externo en pagos QR interoperables Yape-Plin.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-2"
+      ],
+      "activityIds": [
+        "act-lesson-m2-2-obj-m2l2-17"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-19"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l2-18",
+      "statement": "Evaluate or design a solution using: \"Validar que un apetito de riesgo propuesto sea coherente con la estrategia y el tamaño de una fintech en supervisión.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-2"
+      ],
+      "activityIds": [
+        "act-lesson-m2-2-obj-m2l2-18"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-6",
+        "sa-obj-m2l2-18"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m2l3-19",
+      "statement": "Write a response that demonstrates your understanding of: \"Identificar los datos que la SBS exige reportar periódicamente a las fintechs bajo régimen de supervisión.\".",
+      "bloomLevel": "REMEMBER",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-3"
+      ],
+      "activityIds": [
+        "act-lesson-m2-3-obj-m2l3-19"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-35"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l3-20",
+      "statement": "Analyze the following scenario using the concept: \"Diferenciar la probabilidad y el impacto como dimensiones de la matriz y su escala de calificación.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-3"
+      ],
+      "activityIds": [
+        "act-lesson-m2-3-obj-m2l3-20"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-13"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l3-21",
+      "statement": "Evaluate or design a solution using: \"Diseñar un tablero de monitoreo mensual de KRIs para la alta dirección de una fintech peruana.\".",
+      "bloomLevel": "CREATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-3"
+      ],
+      "activityIds": [
+        "act-lesson-m2-3-obj-m2l3-21"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-1",
+        "sa-obj-m2l3-21"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m2l4-22",
+      "statement": "Solve the following task by applying: \"Calcular la priorización de remediación de brechas usando probabilidad e impacto de la matriz de riesgos.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-4"
+      ],
+      "activityIds": [
+        "act-lesson-m2-4-obj-m2l4-22"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-20"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l4-23",
+      "statement": "Write a response that demonstrates your understanding of: \"Explicar cómo los escenarios de pérdida cuantifican exposiciones severas más allá de la matriz cualitativa.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-4"
+      ],
+      "activityIds": [
+        "act-lesson-m2-4-obj-m2l4-23"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-30"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m2l4-24",
+      "statement": "Evaluate or design a solution using: \"Juzgar la suficiencia de la medición de riesgos de una fintech a partir de su matriz y sus escenarios documentados.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m2-4"
+      ],
+      "activityIds": [
+        "act-lesson-m2-4-obj-m2l4-24"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-7",
+        "sa-obj-m2l4-24"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l1-25",
+      "statement": "Write a response that demonstrates your understanding of: \"Explicar el flujo de aprobación del apetito de riesgo desde la propuesta hasta la aprobación del directorio.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-1"
+      ],
+      "activityIds": [
+        "act-lesson-m3-1-obj-m3l1-25"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-31"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m3l1-26",
+      "statement": "Solve the following task by applying: \"Implementar la revisión anual obligatoria del apetito de riesgo con evidencia documental de la sesión de directorio.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-1"
+      ],
+      "activityIds": [
+        "act-lesson-m3-1-obj-m3l1-26"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-21"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m3l1-27",
+      "statement": "Analyze the following scenario using the concept: \"Atribuir responsabilidades de riesgo a cada línea de defensa en un incidente de fraude interno documentado.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-1"
+      ],
+      "activityIds": [
+        "act-lesson-m3-1-obj-m3l1-27"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-14",
+        "sa-obj-m3l1-27"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l2-28",
+      "statement": "Write a response that demonstrates your understanding of: \"Reconocer los componentes obligatorios del plan de continuidad del negocio (PCN) bajo el marco de la SBS.\".",
+      "bloomLevel": "REMEMBER",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-2"
+      ],
+      "activityIds": [
+        "act-lesson-m3-2-obj-m3l2-28"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-36"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m3l2-29",
+      "statement": "Solve the following task by applying: \"Ejecutar un ejercicio de simulación anual del plan de continuidad del negocio y documentar las lecciones aprendidas.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-2"
+      ],
+      "activityIds": [
+        "act-lesson-m3-2-obj-m3l2-29"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-22",
+        "sa-obj-m3l2-29"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l2-30",
+      "statement": "Evaluate or design a solution using: \"Redactar la sección de estrategias de recuperación (RTO/RPO) de un PCN para una plataforma de pagos crítica.\".",
+      "bloomLevel": "CREATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-2"
+      ],
+      "activityIds": [
+        "act-lesson-m3-2-obj-m3l2-30"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-2",
+        "sa-obj-m3l2-30"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l3-31",
+      "statement": "Write a response that demonstrates your understanding of: \"Describir el contenido de los reportes periódicos que las fintechs supervisadas presentan a la SBS.\".",
+      "bloomLevel": "UNDERSTAND",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-3"
+      ],
+      "activityIds": [
+        "act-lesson-m3-3-obj-m3l3-31"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-32"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m3l3-32",
+      "statement": "Analyze the following scenario using the concept: \"Examinar cómo el riesgo de ciberataques domina las estadísticas de incidentes del sistema financiero peruano.\".",
+      "bloomLevel": "ANALYZE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-3"
+      ],
+      "activityIds": [
+        "act-lesson-m3-3-obj-m3l3-32"
+      ],
+      "assessmentIds": [
+        "mcq-quiz"
+      ],
+      "questionIds": [
+        "q-15"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 1
+    },
+    {
+      "objectiveId": "obj-m3l3-33",
+      "statement": "Evaluate or design a solution using: \"Recomendar mejoras al programa de capacitación continua del personal para reducir el fraude interno.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-3"
+      ],
+      "activityIds": [
+        "act-lesson-m3-3-obj-m3l3-33"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-8",
+        "sa-obj-m3l3-33"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l4-34",
+      "statement": "Solve the following task by applying: \"Compilar la matriz de riesgos, el apetito aprobado y el PCN en un expediente de cumplimiento auditable ante la SBS.\".",
+      "bloomLevel": "APPLY",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-4"
+      ],
+      "activityIds": [
+        "act-lesson-m3-4-obj-m3l4-34"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-23",
+        "sa-obj-m3l4-34"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l4-35",
+      "statement": "Evaluate or design a solution using: \"Valorar la preparación global de una fintech para una inspección SBS a partir de su documentación de riesgos.\".",
+      "bloomLevel": "EVALUATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-4"
+      ],
+      "activityIds": [
+        "act-lesson-m3-4-obj-m3l4-35"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-9",
+        "sa-obj-m3l4-35"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    },
+    {
+      "objectiveId": "obj-m3l4-36",
+      "statement": "Evaluate or design a solution using: \"Componer un informe ejecutivo para el directorio que resuma el estado del sistema de gestión de riesgos y las brechas pendientes.\".",
+      "bloomLevel": "CREATE",
+      "moduleId": "",
+      "lessonIds": [
+        "lesson-m3-4"
+      ],
+      "activityIds": [
+        "act-lesson-m3-4-obj-m3l4-36"
+      ],
+      "assessmentIds": [
+        "mcq-quiz",
+        "short-answer"
+      ],
+      "questionIds": [
+        "q-4",
+        "sa-obj-m3l4-36"
+      ],
+      "coverageStatus": "DIRECT",
+      "directQuestionCount": 2
+    }
+  ]
+}

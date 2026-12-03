@@ -1,0 +1,154 @@
+{
+  "courseQualityStatus": "PASS",
+  "checks": [
+    {
+      "gate": "ContentQuality",
+      "check": "A1. No empty lessons",
+      "passed": true,
+      "message": "All lessons have non-empty content",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "A2. Lessons reference valid objectiveIds",
+      "passed": true,
+      "message": "All lesson objective references are valid",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "A3. Activities have non-empty prompts",
+      "passed": true,
+      "message": "All activities have non-empty prompts",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "A4. Activities reference valid objectiveIds",
+      "passed": true,
+      "message": "All activity objective references are valid",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "B1. Lesson objectives match spec",
+      "passed": true,
+      "message": "All lesson objectives match the curriculum spec",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "C1. Evidence references are valid",
+      "passed": true,
+      "message": "All evidence references are valid",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "D1. All objectives have content coverage",
+      "passed": true,
+      "message": "All objectives have content coverage",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "D2. All objectives have activity coverage",
+      "passed": true,
+      "message": "All objectives have activity coverage",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "D3. All objectives have assessment coverage",
+      "passed": true,
+      "message": "All objectives have assessment coverage",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "E1. No orphan lessons",
+      "passed": true,
+      "message": "All lessons belong to spec modules",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "E2. Fallback usage tracked",
+      "passed": true,
+      "message": "No fallback lessons",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "V32-1. No placeholder/prompt text in artifacts",
+      "passed": true,
+      "message": "No placeholder or prompt text detected in artifacts",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "V32-3. Lesson content matches lesson title (topic relevance)",
+      "passed": true,
+      "message": "All lessons have >30% title keyword overlap with content",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "V32-4. No mojibake/encoding errors in lessons",
+      "passed": true,
+      "message": "No encoding errors detected in lesson content",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "ContentQuality",
+      "check": "V32-6. Claim grounding ≥ 50% (evidence-supported claims)",
+      "passed": true,
+      "message": "Claim grounding OK: 51.5% claims supported by evidence",
+      "severity": "BLOCKER"
+    },
+    {
+      "gate": "Assessment",
+      "check": "Assessment coverage ≥ 50%",
+      "passed": true,
+      "message": "Assessment coverage: 100%",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "Premium",
+      "check": "Premium decision not REJECTED",
+      "passed": true,
+      "message": "Premium decision: PREMIUM_READY (score: 96)",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "Fallback",
+      "check": "Fallback usage < 50%",
+      "passed": true,
+      "message": "Fallback usage: 0% of lessons",
+      "severity": "WARNING"
+    },
+    {
+      "gate": "GenerationMode",
+      "check": "Generation mode is not FALLBACK",
+      "passed": true,
+      "message": "Generation mode: GENERATED",
+      "severity": "WARNING"
+    }
+  ],
+  "failures": [],
+  "warnings": [],
+  "objectiveCoverage": 100,
+  "contentCoverage": 100,
+  "activityCoverage": 100,
+  "assessmentCoverage": 100,
+  "evidenceCoverage": 28,
+  "fallbackUsage": 0,
+  "generationMode": "GENERATED",
+  "contentQualityStatus": "PASS",
+  "premiumDecision": "PREMIUM_READY",
+  "assessmentCoveragePercent": 100,
+  "corrected": true,
+  "correctedAt": "2026-12-03T02:25:30.834Z",
+  "correctionReason": "V28/V30 + 5E-R3 P1: re-evaluated with REAL pipeline state (generationMode/fallbackPct from the worker manifest; coverage patched only with a real alignment-derived number). Worker findings are preserved (failures/warnings union); a REJECT is never overwritten favorably.",
+  "originalCourseQualityStatus": "PASS"
+}
